@@ -16,31 +16,17 @@ A home server project on a ThinkPad T440.
 ## Constraints
 
 - The router is managed by someone else, so there is no port forwarding or DHCP reservation.
-- All work happens inside the local network.
 
 ## Progress
-
-### Stage 1: Linux fundamentals
 - [x] Baseline system documentation: [docs/01-linux-basics.md](docs/01-linux-basics.md)
 - [x] SSH server and first remote login: [docs/02-ssh-setup.md](docs/02-ssh-setup.md)
 - [x] SSH key authentication and firewall: [docs/03-ssh-keys-and-firewall.md](docs/03-ssh-keys-and-firewall.md)
-
-### Stage 2: Networking
 - [x] IP addresses, DHCP, DNS, ports: [docs/04-networking.md](docs/04-networking.md)
 - [x] Stable address on Wi-Fi [docs/05-reliable-access.md](docs/05-reliable-access.md)
 - [x] Remote access with Tailscale
 
-### Stage 3: Services
-- [ ] File server
-- [ ] Small website
-- [ ] Database
-- [ ] Services starting automatically on boot
-
-### Stage 4: Administration
-- [ ] Backups
-- [ ] Monitoring (CPU, RAM, disk)
-- [ ] Log inspection
-- [ ] Hardening and updates
+### Services
+File server
 
 ## Repository layout
 
